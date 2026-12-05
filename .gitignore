@@ -1,0 +1,8 @@
+.env.local
+.env
+.env.production
+.env.production.local
+node_modules/
+.next/
+.DS_Store
+*.log
